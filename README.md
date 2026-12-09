@@ -72,7 +72,7 @@ freee K.K. (freee株式会社) is a Japanese cloud business-management SaaS comp
 
 Everything profiled for freee is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/freee/](https://apis.io/providers/freee/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (41)
 
 - [freee Account Items API](https://apis.io/apis/freee/freee-account-items-api/) — Accounting account items / chart of accounts (勘定科目).
 - [freee Attendance API](https://apis.io/apis/freee/freee-attendance-api/) — Time clocks (打刻) and work records (勤怠).
@@ -86,6 +86,35 @@ Everything profiled for freee is published on APIs.io rather than in this reposi
 - [freee Payroll API](https://apis.io/apis/freee/freee-payroll-api/) — Employee payroll statements (給与明細) and bonuses.
 - [freee Taxes API](https://apis.io/apis/freee/freee-taxes-api/) — Tax codes (税区分) available to a company.
 - [freee Wallet Transactions API](https://apis.io/apis/freee/freee-wallet-transactions-api/) — Wallet transactions / statement lines (明細) and walletables (口座).
+- [freee Account groups API](https://apis.io/apis/freee/freee-account-groups-api/) — <p>決算書表示名</p>
+- [freee Approval flow routes API](https://apis.io/apis/freee/freee-approval-flow-routes-api/) — <p>申請経路</p>
+- [freee Approval requests API](https://apis.io/apis/freee/freee-approval-requests-api/) — <p>各種申請</p>
+- [freee Banks API](https://apis.io/apis/freee/freee-banks-api/) — <p>連携サービス</p>
+- [freee Expense application amount calculations API](https://apis.io/apis/freee/freee-expense-application-amount-calculations-api/) — <p>経費申請の金額の自動計算</p>
+- [freee Expense application currencies API](https://apis.io/apis/freee/freee-expense-application-currencies-api/) — <p>経費精算の外貨</p>
+- [freee Expense application forms API](https://apis.io/apis/freee/freee-expense-application-forms-api/) — The Expense application forms API from freee, for expense application forms.
+- [freee Expense application line templates API](https://apis.io/apis/freee/freee-expense-application-line-templates-api/) — <p>経費科目</p>
+- [freee Expense applications API](https://apis.io/apis/freee/freee-expense-applications-api/) — <p>経費精算</p>
+- [freee Fixed assets API](https://apis.io/apis/freee/freee-fixed-assets-api/) — <p>固定資産台帳</p>
+- [freee General ledgers API](https://apis.io/apis/freee/freee-general-ledgers-api/) — <p>総勘定元帳</p>
+- [freee Items API](https://apis.io/apis/freee/freee-items-api/) — <p>品目</p>
+- [freee Manual Journals API](https://apis.io/apis/freee/freee-manualjournals-api/) — <p>振替伝票</p>
+- [freee Payment requests API](https://apis.io/apis/freee/freee-payment-requests-api/) — <p>支払依頼</p>
+- [freee Payments API](https://apis.io/apis/freee/freee-payments-api/) — <p>取引（収入・支出）の支払行</p>
+- [freee Purchase requests API](https://apis.io/apis/freee/freee-purchase-requests-api/) — <p>購買申請</p>
+- [freee Quotations API](https://apis.io/apis/freee/freee-quotations-api/) — <p>見積書</p>
+- [freee Receipts API](https://apis.io/apis/freee/freee-receipts-api/) — <p>ファイルボックス（証憑ファイル）</p>
+- [freee Renews API](https://apis.io/apis/freee/freee-renews-api/) — <p>取引（収入・支出）の+更新</p>
+- [freee Sections API](https://apis.io/apis/freee/freee-sections-api/) — <p>部門</p>
+- [freee Segment tags API](https://apis.io/apis/freee/freee-segment-tags-api/) — <p>セグメントタグ</p>
+- [freee Selectables API](https://apis.io/apis/freee/freee-selectables-api/) — <p>フォーム用選択項目情報</p>
+- [freee Tags API](https://apis.io/apis/freee/freee-tags-api/) — <p>メモタグ</p>
+- [freee Transfers API](https://apis.io/apis/freee/freee-transfers-api/) — <p>取引（振替）</p>
+- [freee Trial balance API](https://apis.io/apis/freee/freee-trial-balance-api/) — <p>試算表</p>
+- [freee User matchers API](https://apis.io/apis/freee/freee-user-matchers-api/) — <p>自動登録ルール</p>
+- [freee Users API](https://apis.io/apis/freee/freee-users-api/) — <p>ユーザー</p>
+- [freee Wallet txns API](https://apis.io/apis/freee/freee-wallet-txns-api/) — <p>口座明細</p>
+- [freee Walletables API](https://apis.io/apis/freee/freee-walletables-api/) — <p>口座</p>
 
 ### Published properties
 
@@ -95,7 +124,27 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Freee Agentic Access](https://apis.io/agentic-access/freee/freee-agentic-access/)
+- [freee Agentic Access](https://apis.io/agentic-access/freee/freee-agentic-access/)
+
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [AccountItem](https://apis.io/schemas/freee/freee-account-item/)
+- [Company](https://apis.io/schemas/freee/freee-company/)
+- [Deal](https://apis.io/schemas/freee/freee-deal/)
+- [DealCreateParams](https://apis.io/schemas/freee/freee-deal-create-params/)
+- [Employee](https://apis.io/schemas/freee/freee-employee/)
+- [Invoice](https://apis.io/schemas/freee/freee-invoice/)
+- [Partner](https://apis.io/schemas/freee/freee-partner/)
+- [TimeClock](https://apis.io/schemas/freee/freee-time-clock/)
+- [WalletTxn](https://apis.io/schemas/freee/freee-wallet-txn/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Freee Context](https://apis.io/jsonld/freee/freee-context/)
 
 #### Collections (13)
 
@@ -115,30 +164,42 @@ Postman and Open Collection request collections.
 - [freee API (Accounting and HR/Payroll) Account Items Taxes API](https://apis.io/collections/freee/open-freee-taxes-api/)
 - [freee API (Accounting and HR/Payroll) Account Items Wallet Transactions API](https://apis.io/collections/freee/open-freee-wallet-transactions-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [freee API Rules](https://apis.io/rules/freee/freee-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Freee Authentication](https://apis.io/security/freee/freee-authentication/)
-- [Freee Domain Security](https://apis.io/security/freee/freee-domain-security/)
+- [freee Authentication](https://apis.io/security/freee/freee-authentication/)
+- [freee Domain Security](https://apis.io/security/freee/freee-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [freee Scopes](https://apis.io/scopes/freee/freee-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Freee Plans Pricing](https://apis.io/plans/freee/freee-plans-pricing/)
+- [freee Plans Pricing](https://apis.io/plans/freee/freee-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Freee Rate Limits](https://apis.io/rate-limits/freee/freee-rate-limits/)
+- [freee Rate Limits](https://apis.io/rate-limits/freee/freee-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Freee Finops](https://apis.io/finops/freee/freee-finops/)
+- [freee Finops](https://apis.io/finops/freee/freee-finops/)
 
 ## Where to find this API
 
@@ -146,23 +207,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.freee.co.jp/)
 - [Documentation](https://developer.freee.co.jp/)
+- [API reference](https://developer.freee.co.jp/reference)
+- [Pricing](https://www.freee.co.jp/pricing/)
+- [Support](https://support.freee.co.jp/hc/ja)
 - [Blog](https://www.freee.co.jp/blog/)
+- [Security](https://www.freee.co.jp/security/)
+- [Terms of service](https://www.freee.co.jp/terms/)
+- [Privacy policy](https://www.freee.co.jp/privacy_policy?referral=helppage)
 - [GitHub](https://github.com/freee)
+- [Status](https://status.freee.co.jp/)
 
 ## API Evangelist rating
 
-**Kin Score 26.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 51.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 55.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 30.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -172,7 +240,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -185,8 +253,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Employment & Payroll
+**Regulatory alignment 5.9** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/freee/](https://apis.io/providers/freee/).
 
