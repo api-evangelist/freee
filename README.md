@@ -126,19 +126,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [freee Agentic Access](https://apis.io/agentic-access/freee/freee-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (106)
 
 The data models the API reads and writes.
 
+- [accountGroupCreateParams](https://apis.io/schemas/freee/freee-account-group-create-params/)
+- [accountGroupCreateResponse](https://apis.io/schemas/freee/freee-account-group-create-response/)
 - [AccountItem](https://apis.io/schemas/freee/freee-account-item/)
+- [approvalFlowRouteResponse](https://apis.io/schemas/freee/freee-approval-flow-route-response/)
+- [approvalFlowRoutesIndexResponse](https://apis.io/schemas/freee/freee-approval-flow-routes-index-response/)
+- [approvalRequestCreateParams](https://apis.io/schemas/freee/freee-approval-request-create-params/)
+- [approvalRequestFormIndexResponse](https://apis.io/schemas/freee/freee-approval-request-form-index-response/)
+- [approvalRequestFormResponse](https://apis.io/schemas/freee/freee-approval-request-form-response/)
+- [approvalRequestResponse](https://apis.io/schemas/freee/freee-approval-request-response/)
+- [approvalRequestUpdateParams](https://apis.io/schemas/freee/freee-approval-request-update-params/)
+- [approvalRequestsIndexResponse](https://apis.io/schemas/freee/freee-approval-requests-index-response/)
+- [bank](https://apis.io/schemas/freee/freee-bank/)
+- [bankResponse](https://apis.io/schemas/freee/freee-bank-response/)
 - [Company](https://apis.io/schemas/freee/freee-company/)
 - [Deal](https://apis.io/schemas/freee/freee-deal/)
 - [DealCreateParams](https://apis.io/schemas/freee/freee-deal-create-params/)
+- [dealResponse](https://apis.io/schemas/freee/freee-deal-response/)
 - [Employee](https://apis.io/schemas/freee/freee-employee/)
-- [Invoice](https://apis.io/schemas/freee/freee-invoice/)
-- [Partner](https://apis.io/schemas/freee/freee-partner/)
-- [TimeClock](https://apis.io/schemas/freee/freee-time-clock/)
-- [WalletTxn](https://apis.io/schemas/freee/freee-wallet-txn/)
+- [expenseApplicationActionCreateParams](https://apis.io/schemas/freee/freee-expense-application-action-create-params/)
+- [expenseApplicationAmountCalculationCreateParams](https://apis.io/schemas/freee/freee-expense-application-amount-calculation-create-params/)
+- [expenseApplicationAmountCalculationResponse](https://apis.io/schemas/freee/freee-expense-application-amount-calculation-response/)
+- [expenseApplicationCreateParams](https://apis.io/schemas/freee/freee-expense-application-create-params/)
+- [expenseApplicationCurrenciesIndexResponse](https://apis.io/schemas/freee/freee-expense-application-currencies-index-response/)
+- [expense_application_currency](https://apis.io/schemas/freee/freee-expense-application-currency/)
+- [expenseApplicationCurrencyParams](https://apis.io/schemas/freee/freee-expense-application-currency-params/)
+- …and 81 more published on APIs.io
 
 #### JSON-LD (1)
 
